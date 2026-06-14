@@ -1,0 +1,5 @@
+# 依赖
+requests
+
+# Python 3 内置（无需安装）
+# tkinter, json, threading, datetime, urllib, hashlib 等

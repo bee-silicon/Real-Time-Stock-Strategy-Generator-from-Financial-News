@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 配置文件（含 API Key）
+config.json
+
+# 运行时数据（自动生成）
+news_cache/
+news_auto_strategies/
+news_ai_analysis_logs/
+news_strategy_config/
+news_strategy_log.txt
+
+# macOS
+.DS_Store
